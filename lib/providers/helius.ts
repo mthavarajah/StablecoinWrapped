@@ -106,7 +106,7 @@ export async function fetchSolana(
         sortOrder: 'desc',
         limit: PAGE,
         encoding: 'jsonParsed',
-        maxSupportedTransactionVersion: 0,
+        maxSupportedTransactionVersion: 1,
         ...(token ? { paginationToken: token } : {}),
         filters: {
           blockTime: { gte: range.start, lte: range.end },

@@ -25,3 +25,15 @@ Deviations from AGENTS.md made during the build, with the reason for each.
 9. **DefiLlama `batchHistorical` is GET.** AGENTS.md says POST; the endpoint returns 404 for POST.
 10. **Solana fees are counted whenever the wallet is the fee payer** of a transaction that moved a tracked
     stablecoin (§4.3), so a swap into USDC that the wallet signed counts as a fee-paying transaction.
+11. **Deployed without Upstash Redis.** `vercel integration add upstash/upstash-kv` stops at a marketplace
+    terms page that must be accepted in a browser. Production runs on the in-memory cache fallback (§8):
+    repeat wraps hit the cache only on the same warm instance, rate limiting is off, and share images show
+    the generic card unless the wrap is cached on the instance rendering them. Accept the terms at
+    https://vercel.com/mathus-projects-eff27781/~/integrations/accept-terms/upstash, then run
+    `npx vercel integration add upstash/upstash-kv --meta primaryRegion=iad1` and redeploy; no code change needed.
+12. **Only Ethereum is enabled on the Alchemy key.** Base, Arbitrum, Optimism and Polygon return HTTP 403, so
+    EVM wraps currently show Ethereum only (the other chips fade on the loading screen, per §4.2). Enable
+    those networks for the app in the Alchemy dashboard; no code change needed.
+13. **Helius pages are 1,000 transactions** (the method's maximum) and version-1 transactions are accepted.
+    Very high-frequency Solana bot wallets can still exceed the 50 s per-chain budget; that chain is then
+    reported as failed instead of timing out the whole request.

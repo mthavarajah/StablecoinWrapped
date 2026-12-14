@@ -31,9 +31,9 @@ Deviations from AGENTS.md made during the build, with the reason for each.
     the generic card unless the wrap is cached on the instance rendering them. Accept the terms at
     https://vercel.com/mathus-projects-eff27781/~/integrations/accept-terms/upstash, then run
     `npx vercel integration add upstash/upstash-kv --meta primaryRegion=iad1` and redeploy; no code change needed.
-12. **Only Ethereum is enabled on the Alchemy key.** Base, Arbitrum, Optimism and Polygon return HTTP 403, so
-    EVM wraps currently show Ethereum only (the other chips fade on the loading screen, per §4.2). Enable
-    those networks for the app in the Alchemy dashboard; no code change needed.
+12. **Alchemy networks were enabled after the first deploy.** At launch the key only had Ethereum, so Base,
+    Arbitrum, Optimism and Polygon returned HTTP 403. All five EVM chains are now enabled, and the wraps cached
+    before that were cleared from Redis.
 13. **Helius pages are 1,000 transactions** (the method's maximum) and version-1 transactions are accepted.
     Very high-frequency Solana bot wallets can still exceed the 50 s per-chain budget; that chain is then
     reported as failed instead of timing out the whole request.

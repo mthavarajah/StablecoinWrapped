@@ -22,15 +22,15 @@ export default function Home() {
       <div className={s.stack} aria-hidden="true">
         <div className={`${s.card} ${s.c1}`}>
           <small>Total moved</small>
-          <div className="big">$284,512</div>
+          <div className={`big ${s.big}`}>$284,512</div>
         </div>
         <div className={`${s.card} ${s.c2}`}>
           <small>Your archetype</small>
-          <div className="big">The Bridge Hopper</div>
+          <div className={`big ${s.big}`}>The Bridge Hopper</div>
         </div>
         <div className={`${s.card} ${s.c3}`}>
           <small>Top stablecoin</small>
-          <div className="big">USDC, 68%</div>
+          <div className={`big ${s.big}`}>USDC, 68%</div>
         </div>
       </div>
     </section>

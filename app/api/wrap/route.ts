@@ -1,8 +1,10 @@
 import { NextRequest } from 'next/server';
-import { detectAddress } from '@/lib/address';
 import { fixtureEnabled, runFixture } from '@/lib/fixture';
 import { ndjsonStream, NDJSON_HEADERS } from '@/lib/ndjson';
+import { allow, clientIp } from '@/lib/ratelimit';
+import { detectAddress } from '@/lib/address';
 import { chainsFor, wrapQuery } from '@/lib/request';
+import { resolveTarget, runWrap } from '@/lib/wrap';
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -17,16 +19,21 @@ export async function GET(req: NextRequest) {
   });
   if (!parsed.success) return Response.json({ error: 'invalid_address' }, { status: 400 });
   const q = parsed.data;
-  const detected = detectAddress(q.address)!;
+
+  if (!(await allow(clientIp(req.headers)))) return Response.json({ error: 'rate_limited' }, { status: 429 });
 
   if (fixtureEnabled()) {
+    const chains = chainsFor(detectAddress(q.address)!);
     return new Response(
-      ndjsonStream((emit) => runFixture(chainsFor(detected), emit, q.year)),
+      ndjsonStream((emit) => runFixture(chains, emit, q.year)),
       { headers: NDJSON_HEADERS },
     );
   }
+
+  const target = await resolveTarget(q.address);
+  if (!target) return Response.json({ error: 'invalid_address' }, { status: 400 });
   return new Response(
-    ndjsonStream(async (emit) => emit({ type: 'error', code: 'upstream' })),
+    ndjsonStream((emit) => runWrap(target, q.year, q.tz, emit)),
     { headers: NDJSON_HEADERS },
   );
 }

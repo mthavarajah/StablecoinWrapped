@@ -19,3 +19,9 @@ Deviations from AGENTS.md made during the build, with the reason for each.
 6. **Payroll archetype uses each month's largest inflow.** "Inflows within ±2 days of the same day-of-month"
    would fire for any wallet that receives daily, so the rule looks at the day of each month's biggest inflow.
 7. **"About" figures round to two significant digits** (`$779.48 → $780`), matching the reference copy.
+8. **Tron fees come from the account transaction list, not `gettransactioninfobyid`.** One request returns
+   200 transactions with `net_fee`/`energy_fee`, versus one request per transaction — the difference between
+   ~50 and ~10,000 calls for a capped wallet, which would not fit in the function time limit.
+9. **DefiLlama `batchHistorical` is GET.** AGENTS.md says POST; the endpoint returns 404 for POST.
+10. **Solana fees are counted whenever the wallet is the fee payer** of a transaction that moved a tracked
+    stablecoin (§4.3), so a swap into USDC that the wallet signed counts as a fee-paying transaction.

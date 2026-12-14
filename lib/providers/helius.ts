@@ -4,7 +4,7 @@ import { rpc } from './http';
 
 export const CAP = 10_000;
 const P = 'helius';
-const PAGE = 100;
+const PAGE = 1000;
 
 export function heliusUrl(key: string): string {
   return `https://mainnet.helius-rpc.com/?api-key=${key}`;

@@ -3,9 +3,11 @@
 **Your year in stablecoins, wrapped.** Paste any wallet (EVM, Solana or Tron) and get a Spotify-Wrapped-style
 story of its USDC, USDT, PYUSD, DAI and other stablecoin activity, then a full dashboard you can share.
 
+**Live:** https://stablecoin-wrapped.vercel.app
+
 ![Stablecoin Wrapped dashboard](docs/screenshots/app-1280-dashboard.png)
 
-[![CI](https://github.com/mthavarajah/stablecoin-wrapped/actions/workflows/ci.yml/badge.svg)](https://github.com/mthavarajah/stablecoin-wrapped/actions/workflows/ci.yml)
+[![CI](https://github.com/mthavarajah/StablecoinWrapped/actions/workflows/ci.yml/badge.svg)](https://github.com/mthavarajah/StablecoinWrapped/actions/workflows/ci.yml)
 
 ## What it does
 

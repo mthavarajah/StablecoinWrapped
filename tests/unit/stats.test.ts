@@ -122,3 +122,26 @@ describe('computeWrap', () => {
     expect(r.chains).toEqual(chains);
   });
 });
+
+describe('zero shares', () => {
+  it('drops coins and chains that round to 0%', () => {
+    const r = computeWrap({
+      address: W,
+      displayAddress: W,
+      year: 2026,
+      tz: 'UTC',
+      capped: false,
+      fees: [],
+      transfers: [
+        tx('2026-02-01T05:00:00Z', 'in', 100_000),
+        tx('2026-02-02T05:00:00Z', 'in', 1, { token: 'USDT' }),
+        tx('2026-02-03T05:00:00Z', 'in', 1, { chain: 'base' }),
+      ],
+    })!;
+    expect(r.coins.map((c) => c.symbol)).toEqual(['USDC']);
+    expect(r.chainSplit.map((c) => c.chain)).toEqual(['ethereum']);
+    expect(r.chains).toEqual(['ethereum', 'base']);
+    expect(r.copy.coin.sub).toBe('100% of everything you moved was USDC.');
+    expect(r.copy.chains.sub).toBe('100% of your volume happened on Ethereum.');
+  });
+});

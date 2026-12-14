@@ -41,11 +41,11 @@ export function habit(peak: number): { title: string; short: string } {
 export function buildCopy(x: CopyInput): StoryCopy {
   const chainsWord = x.chainCount === 1 ? '1 chain.' : `${x.chainCount} chains.`;
 
-  const [c1, c2] = x.coins.filter((c) => c.symbol !== 'Other');
+  const [c1, c2] = x.coins.filter((c) => c.symbol !== 'Other' && c.share > 0);
   let coinSub = `${c1.share}% of everything you moved was ${c1.symbol}.`;
   if (c2) coinSub += ` ${c2.symbol} was ${c1.share - c2.share < 15 ? 'a close' : 'a distant'} second.`;
 
-  const [h1, h2] = x.chainSplit.filter((c) => c.chain !== 'other');
+  const [h1, h2] = x.chainSplit.filter((c) => c.chain !== 'other' && c.share > 0);
   const h1Name = chainName(h1.chain);
   const local = h1.share >= 40;
   const chainSub =

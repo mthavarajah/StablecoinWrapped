@@ -31,7 +31,7 @@ export function fold<K>(entries: [K, number][], max: number, other: K): { key: K
       ? [...sorted.slice(0, max), [other, sorted.slice(max).reduce((a, [, v]) => a + v, 0)]]
       : sorted;
   const s = shares(kept.map(([, v]) => v));
-  return kept.map(([key, usd], i) => ({ key, usd, share: s[i] }));
+  return kept.map(([key, usd], i) => ({ key, usd, share: s[i] })).filter((e, i) => i === 0 || e.share > 0);
 }
 
 /** 0 = no activity; 1–4 = quartiles of non-zero daily volume. */

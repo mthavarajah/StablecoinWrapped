@@ -1,5 +1,5 @@
 import { transferCount } from '@/lib/copy';
-import { longDate, money } from '@/lib/format';
+import { kpiDate, money } from '@/lib/format';
 import type { WrapResult } from '@/lib/types';
 import s from '../Dashboard.module.css';
 
@@ -11,7 +11,7 @@ export function KpiRow({ r }: { r: WrapResult }) {
     ['Transfers', transferCount(r.totals.transfers, r.capped)],
     ['Average transfer', money(r.totals.avgTransfer)],
     ['Active days', `${r.totals.activeDays} of ${daysInYear}`],
-    ['Biggest day', longDate(r.biggestDay.date)],
+    ['Biggest day', kpiDate(r.biggestDay.date)],
   ];
   return (
     <div className={`${s.s12} ${s.kpis}`} data-testid="tile-kpis">

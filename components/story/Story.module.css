@@ -118,6 +118,10 @@
   right: 0;
   width: 65%;
 }
+/* invisible full-height tap zones: arrows/space drive the story, so no focus ring over the slide */
+.tap:focus-visible {
+  outline: none;
+}
 .rise {
   opacity: 0;
   transform: translateY(18px);

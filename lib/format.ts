@@ -31,13 +31,15 @@ export function approxMoney(v: number): string {
 
 /** Fees always show 2 decimals: `$41.20` */
 export function fee(v: number): string {
+  if (v > 0 && v < 0.005) return '<$0.01';
   return '$' + two.format(v);
 }
 
 /** Per-transaction fee in words: `19 cents` below a dollar, `$1.24` otherwise. */
 export function feeEach(v: number): string {
+  if (v < 0.005) return 'less than a cent';
   if (v < 0.995) {
-    const c = Math.max(1, Math.round(v * 100));
+    const c = Math.round(v * 100);
     return c === 1 ? '1 cent' : `${c} cents`;
   }
   return fee(v);
@@ -63,6 +65,14 @@ export function tokenAmount(amount: number, token: string): string {
 export function longDate(date: string): string {
   const [, m, d] = date.split('-').map(Number);
   return `${MONTHS_LONG[m - 1]} ${d}`;
+}
+
+/** Compact KPI date: `March 14` when it fits, else `Dec 14`. */
+export function kpiDate(date: string): string {
+  const long = longDate(date);
+  if (long.length <= 8) return long;
+  const [, m, d] = date.split('-').map(Number);
+  return `${MONTHS_SHORT[m - 1]} ${d}`;
 }
 
 /** `2026-03-14` → `Mar 14` */

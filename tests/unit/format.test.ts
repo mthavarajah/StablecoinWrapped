@@ -14,7 +14,7 @@ describe('format', () => {
     expect(f.approxMoney(779.48)).toBe('$780');
     expect(f.approxMoney(54.4)).toBe('$54');
     expect(f.feeEach(0.1925)).toBe('19 cents');
-    expect(f.feeEach(0.004)).toBe('1 cent');
+    expect(f.feeEach(0.006)).toBe('1 cent');
     expect(f.feeEach(1.234)).toBe('$1.23');
     expect(f.count(1284)).toBe('1,284');
   });
@@ -53,5 +53,17 @@ describe('time + request', () => {
     expect(chainsFor({ kind: 'tron', address: 'T' })).toEqual(['tron']);
     expect(chainsFor({ kind: 'solana', address: 'S' })).toEqual(['solana']);
     expect(chainsFor({ kind: 'ens', name: 'a.eth' })).toHaveLength(5);
+  });
+});
+
+describe('audit fixes', () => {
+  it('tiny fees and KPI dates', () => {
+    expect(f.fee(0.0007)).toBe('<$0.01');
+    expect(f.fee(0)).toBe('$0.00');
+    expect(f.feeEach(0.0004)).toBe('less than a cent');
+    expect(f.feeEach(0.012)).toBe('1 cent');
+    expect(f.kpiDate('2026-03-14')).toBe('March 14');
+    expect(f.kpiDate('2026-12-14')).toBe('Dec 14');
+    expect(f.kpiDate('2026-09-02')).toBe('Sep 2');
   });
 });

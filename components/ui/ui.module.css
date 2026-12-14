@@ -92,6 +92,11 @@
   color: var(--paper);
   font-weight: 700;
 }
+@media (max-width: 600px) {
+  .months > div:not(.hi) > span:first-child {
+    visibility: hidden;
+  }
+}
 
 /* hour bars */
 .hours {

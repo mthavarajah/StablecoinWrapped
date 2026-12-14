@@ -12,7 +12,8 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "probe": "tsx scripts/probe.ts",
-    "verify-seed": "tsx scripts/verify-seed.ts"
+    "verify-seed": "tsx scripts/verify-seed.ts",
+    "check": "npm run lint && npm run typecheck && vitest run --coverage && playwright test"
   },
   "dependencies": {
     "@noble/hashes": "^2.5.0",

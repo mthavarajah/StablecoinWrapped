@@ -1,0 +1,51 @@
+.screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--cobalt);
+  color: var(--paper);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px max(20px, 5vw);
+}
+.inner {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+}
+.who {
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0.85;
+  margin-bottom: 14px;
+}
+.screen h1 {
+  font-size: clamp(46px, 8vw, 92px);
+  line-height: 0.92;
+}
+.sub {
+  font-size: 18px;
+  max-width: 30em;
+  margin: 18px 0 26px;
+  opacity: 0.9;
+}
+.btn {
+  background: var(--lime);
+  color: var(--ink);
+  border: 0;
+  border-radius: 14px;
+  padding: 16px 26px;
+  font: 800 17px var(--archivo);
+  min-height: 52px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+.screen :global(b[data-chain]) {
+  background: rgba(0, 0, 0, 0.22);
+  color: var(--paper);
+}
+.screen :global(b[data-state='done']) {
+  background: var(--lime);
+  color: var(--ink);
+}

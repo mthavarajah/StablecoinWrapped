@@ -1,69 +1,38 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import { AddressForm } from '@/components/AddressForm';
+import { ChainChips } from '@/components/ChainChips';
+import { CHAIN_ORDER } from '@/lib/chains';
+import { defaultYear } from '@/lib/year';
+import s from './page.module.css';
 
 export default function Home() {
+  const year = defaultYear();
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <section className={s.start}>
+      <div>
+        <h1>
+          Your {year} in stablecoins. <span>Wrapped.</span>
+        </h1>
+        <p className={s.lead}>
+          Paste any wallet. We read its USDC, USDT, PYUSD and DAI history across chains and turn a year of transfers
+          into a story worth sharing.
+        </p>
+        <AddressForm />
+        <ChainChips chains={CHAIN_ORDER} />
+      </div>
+      <div className={s.stack} aria-hidden="true">
+        <div className={`${s.card} ${s.c1}`}>
+          <small>Total moved</small>
+          <div className="big">$284,512</div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className={`${s.card} ${s.c2}`}>
+          <small>Your archetype</small>
+          <div className="big">The Bridge Hopper</div>
         </div>
-      </main>
-    </div>
+        <div className={`${s.card} ${s.c3}`}>
+          <small>Top stablecoin</small>
+          <div className="big">USDC, 68%</div>
+        </div>
+      </div>
+    </section>
   );
 }

@@ -1,0 +1,145 @@
+.dash {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 28px max(16px, 3vw) 60px;
+}
+.dhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.dhead h1 {
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 0.95;
+}
+.addr {
+  font-size: 14px;
+  color: #a7a39a;
+  margin-top: 6px;
+  overflow-wrap: anywhere;
+}
+.btns {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 14px;
+}
+.tile {
+  border-radius: 22px;
+  padding: 22px;
+  position: relative;
+  overflow: hidden;
+}
+.tile .k {
+  font-weight: 700;
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 6px;
+}
+.tile h3 {
+  font: 900 clamp(22px, 2.4vw, 30px)/1 var(--archivo);
+  margin: 0 0 14px;
+  letter-spacing: -0.01em;
+}
+.s12 {
+  grid-column: span 12;
+}
+.s8 {
+  grid-column: span 8;
+}
+.s7 {
+  grid-column: span 7;
+}
+.s6 {
+  grid-column: span 6;
+}
+.s5 {
+  grid-column: span 5;
+}
+.s4 {
+  grid-column: span 4;
+}
+@media (max-width: 860px) {
+  .s8,
+  .s7,
+  .s6,
+  .s5,
+  .s4 {
+    grid-column: span 12;
+  }
+}
+.hero .big {
+  font: 900 clamp(52px, 8vw, 96px) / 0.9 var(--archivo);
+  letter-spacing: -0.03em;
+}
+.hero p {
+  margin: 12px 0 0;
+  font-size: 17px;
+  max-width: 28em;
+}
+.arch {
+  display: inline-block;
+  margin-top: 16px;
+  background: var(--lime);
+  color: var(--ink);
+  font: 800 15px var(--archivo);
+  padding: 8px 14px;
+  border-radius: 99px;
+}
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+}
+.kpi {
+  background: #18181e;
+  border-radius: 18px;
+  padding: 16px 18px;
+}
+.kpi span {
+  display: block;
+  font-size: 13px;
+  color: #a7a39a;
+  font-weight: 600;
+}
+.kpi b {
+  font: 900 28px/1.1 var(--archivo);
+}
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.tbl td {
+  padding: 11px 0;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.13);
+  font-weight: 600;
+}
+.tbl td:first-child {
+  font: 900 22px var(--archivo);
+  width: 34px;
+}
+.tbl td:last-child {
+  text-align: right;
+}
+.lt td:first-child {
+  font: 700 14px var(--inter);
+  width: 64px;
+  opacity: 0.7;
+}
+.lt td {
+  border-color: rgba(255, 255, 255, 0.1);
+  vertical-align: top;
+}
+.lt span {
+  font-size: 13px;
+  opacity: 0.75;
+  font-weight: 500;
+}

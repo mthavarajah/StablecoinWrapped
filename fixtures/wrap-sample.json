@@ -1,0 +1,2146 @@
+{
+  "address": "0x7a3f9c21e0b4d58e6a1c3f02b9d7e4a6c815d2e9",
+  "displayAddress": "0x7a3f9C21e0b4D58E6A1c3F02b9d7E4a6c815D2e9",
+  "year": 2026,
+  "tz": "America/Toronto",
+  "chains": [
+    "ethereum",
+    "base",
+    "arbitrum",
+    "solana",
+    "tron"
+  ],
+  "primaryChain": "base",
+  "capped": false,
+  "totals": {
+    "moved": 284512,
+    "received": 153304,
+    "sent": 131208,
+    "transfers": 1284,
+    "sentTx": 214,
+    "activeDays": 227,
+    "avgTransfer": 221.58255451713396,
+    "perDay": 779.4849315068493
+  },
+  "coins": [
+    {
+      "symbol": "USDC",
+      "share": 68,
+      "usd": 193468
+    },
+    {
+      "symbol": "USDT",
+      "share": 24,
+      "usd": 68283
+    },
+    {
+      "symbol": "PYUSD",
+      "share": 6,
+      "usd": 17071
+    },
+    {
+      "symbol": "DAI",
+      "share": 2,
+      "usd": 5690
+    }
+  ],
+  "chainSplit": [
+    {
+      "chain": "base",
+      "share": 46,
+      "usd": 130876
+    },
+    {
+      "chain": "solana",
+      "share": 22,
+      "usd": 62593
+    },
+    {
+      "chain": "arbitrum",
+      "share": 14,
+      "usd": 39832
+    },
+    {
+      "chain": "ethereum",
+      "share": 11,
+      "usd": 31296
+    },
+    {
+      "chain": "tron",
+      "share": 7,
+      "usd": 19916
+    }
+  ],
+  "fees": {
+    "total": 41.2,
+    "byChain": [
+      {
+        "chain": "ethereum",
+        "usd": 27.8
+      },
+      {
+        "chain": "base",
+        "usd": 6.1
+      },
+      {
+        "chain": "arbitrum",
+        "usd": 3.9
+      },
+      {
+        "chain": "tron",
+        "usd": 2.98
+      },
+      {
+        "chain": "solana",
+        "usd": 0.42
+      }
+    ],
+    "perTx": 0.1925233644859813
+  },
+  "months": [
+    {
+      "month": 1,
+      "usd": 14226
+    },
+    {
+      "month": 2,
+      "usd": 17071
+    },
+    {
+      "month": 3,
+      "usd": 39832
+    },
+    {
+      "month": 4,
+      "usd": 19916
+    },
+    {
+      "month": 5,
+      "usd": 22761
+    },
+    {
+      "month": 6,
+      "usd": 25606
+    },
+    {
+      "month": 7,
+      "usd": 17071
+    },
+    {
+      "month": 8,
+      "usd": 19916
+    },
+    {
+      "month": 9,
+      "usd": 28451
+    },
+    {
+      "month": 10,
+      "usd": 25606
+    },
+    {
+      "month": 11,
+      "usd": 22761
+    },
+    {
+      "month": 12,
+      "usd": 31296
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-01-01",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-02",
+      "usd": 1395,
+      "level": 3
+    },
+    {
+      "date": "2026-01-03",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-04",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-05",
+      "usd": 697,
+      "level": 2
+    },
+    {
+      "date": "2026-01-06",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-07",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-08",
+      "usd": 697,
+      "level": 2
+    },
+    {
+      "date": "2026-01-09",
+      "usd": 697,
+      "level": 2
+    },
+    {
+      "date": "2026-01-10",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-11",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-12",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-13",
+      "usd": 697,
+      "level": 2
+    },
+    {
+      "date": "2026-01-14",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-15",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-16",
+      "usd": 697,
+      "level": 2
+    },
+    {
+      "date": "2026-01-17",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-18",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-19",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-20",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-21",
+      "usd": 1395,
+      "level": 3
+    },
+    {
+      "date": "2026-01-22",
+      "usd": 697,
+      "level": 2
+    },
+    {
+      "date": "2026-01-23",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-24",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-25",
+      "usd": 1395,
+      "level": 3
+    },
+    {
+      "date": "2026-01-26",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-27",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-28",
+      "usd": 279,
+      "level": 1
+    },
+    {
+      "date": "2026-01-29",
+      "usd": 1395,
+      "level": 3
+    },
+    {
+      "date": "2026-01-30",
+      "usd": 1395,
+      "level": 3
+    },
+    {
+      "date": "2026-01-31",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-01",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-02",
+      "usd": 1447,
+      "level": 2
+    },
+    {
+      "date": "2026-02-03",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-04",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-05",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-06",
+      "usd": 579,
+      "level": 1
+    },
+    {
+      "date": "2026-02-07",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-08",
+      "usd": 2893,
+      "level": 3
+    },
+    {
+      "date": "2026-02-09",
+      "usd": 579,
+      "level": 1
+    },
+    {
+      "date": "2026-02-10",
+      "usd": 1447,
+      "level": 2
+    },
+    {
+      "date": "2026-02-11",
+      "usd": 1447,
+      "level": 2
+    },
+    {
+      "date": "2026-02-12",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-13",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-14",
+      "usd": 579,
+      "level": 1
+    },
+    {
+      "date": "2026-02-15",
+      "usd": 579,
+      "level": 1
+    },
+    {
+      "date": "2026-02-16",
+      "usd": 579,
+      "level": 1
+    },
+    {
+      "date": "2026-02-17",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-18",
+      "usd": 2893,
+      "level": 3
+    },
+    {
+      "date": "2026-02-19",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-20",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-21",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-22",
+      "usd": 579,
+      "level": 1
+    },
+    {
+      "date": "2026-02-23",
+      "usd": 2893,
+      "level": 3
+    },
+    {
+      "date": "2026-02-24",
+      "usd": 577,
+      "level": 1
+    },
+    {
+      "date": "2026-02-25",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-26",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-27",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-28",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-01",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-02",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-03",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-04",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-05",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-06",
+      "usd": 191,
+      "level": 3
+    },
+    {
+      "date": "2026-03-07",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-08",
+      "usd": 95,
+      "level": 2
+    },
+    {
+      "date": "2026-03-09",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-10",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-11",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-12",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-13",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-14",
+      "usd": 38400,
+      "level": 4
+    },
+    {
+      "date": "2026-03-15",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-16",
+      "usd": 95,
+      "level": 2
+    },
+    {
+      "date": "2026-03-17",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-18",
+      "usd": 38,
+      "level": 1
+    },
+    {
+      "date": "2026-03-19",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-20",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-21",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-22",
+      "usd": 95,
+      "level": 2
+    },
+    {
+      "date": "2026-03-23",
+      "usd": 95,
+      "level": 2
+    },
+    {
+      "date": "2026-03-24",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-25",
+      "usd": 95,
+      "level": 2
+    },
+    {
+      "date": "2026-03-26",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-27",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-28",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-29",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-30",
+      "usd": 386,
+      "level": 4
+    },
+    {
+      "date": "2026-03-31",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-01",
+      "usd": 383,
+      "level": 1
+    },
+    {
+      "date": "2026-04-02",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-03",
+      "usd": 383,
+      "level": 1
+    },
+    {
+      "date": "2026-04-04",
+      "usd": 383,
+      "level": 1
+    },
+    {
+      "date": "2026-04-05",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-06",
+      "usd": 1915,
+      "level": 3
+    },
+    {
+      "date": "2026-04-07",
+      "usd": 1915,
+      "level": 3
+    },
+    {
+      "date": "2026-04-08",
+      "usd": 1915,
+      "level": 3
+    },
+    {
+      "date": "2026-04-09",
+      "usd": 1915,
+      "level": 3
+    },
+    {
+      "date": "2026-04-10",
+      "usd": 1915,
+      "level": 3
+    },
+    {
+      "date": "2026-04-11",
+      "usd": 958,
+      "level": 2
+    },
+    {
+      "date": "2026-04-12",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-13",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-14",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-15",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-16",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-17",
+      "usd": 383,
+      "level": 1
+    },
+    {
+      "date": "2026-04-18",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-19",
+      "usd": 958,
+      "level": 2
+    },
+    {
+      "date": "2026-04-20",
+      "usd": 383,
+      "level": 1
+    },
+    {
+      "date": "2026-04-21",
+      "usd": 383,
+      "level": 1
+    },
+    {
+      "date": "2026-04-22",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-23",
+      "usd": 1915,
+      "level": 3
+    },
+    {
+      "date": "2026-04-24",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-25",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-26",
+      "usd": 1915,
+      "level": 3
+    },
+    {
+      "date": "2026-04-27",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-28",
+      "usd": 383,
+      "level": 1
+    },
+    {
+      "date": "2026-04-29",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-30",
+      "usd": 1914,
+      "level": 3
+    },
+    {
+      "date": "2026-05-01",
+      "usd": 358,
+      "level": 1
+    },
+    {
+      "date": "2026-05-02",
+      "usd": 1792,
+      "level": 3
+    },
+    {
+      "date": "2026-05-03",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-04",
+      "usd": 1792,
+      "level": 3
+    },
+    {
+      "date": "2026-05-05",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-06",
+      "usd": 1792,
+      "level": 3
+    },
+    {
+      "date": "2026-05-07",
+      "usd": 358,
+      "level": 1
+    },
+    {
+      "date": "2026-05-08",
+      "usd": 358,
+      "level": 1
+    },
+    {
+      "date": "2026-05-09",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-10",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-11",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-12",
+      "usd": 358,
+      "level": 1
+    },
+    {
+      "date": "2026-05-13",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-14",
+      "usd": 896,
+      "level": 2
+    },
+    {
+      "date": "2026-05-15",
+      "usd": 896,
+      "level": 2
+    },
+    {
+      "date": "2026-05-16",
+      "usd": 896,
+      "level": 2
+    },
+    {
+      "date": "2026-05-17",
+      "usd": 358,
+      "level": 1
+    },
+    {
+      "date": "2026-05-18",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-19",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-20",
+      "usd": 1792,
+      "level": 3
+    },
+    {
+      "date": "2026-05-21",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-22",
+      "usd": 358,
+      "level": 1
+    },
+    {
+      "date": "2026-05-23",
+      "usd": 1792,
+      "level": 3
+    },
+    {
+      "date": "2026-05-24",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-25",
+      "usd": 1792,
+      "level": 3
+    },
+    {
+      "date": "2026-05-26",
+      "usd": 896,
+      "level": 2
+    },
+    {
+      "date": "2026-05-27",
+      "usd": 3584,
+      "level": 4
+    },
+    {
+      "date": "2026-05-28",
+      "usd": 1792,
+      "level": 3
+    },
+    {
+      "date": "2026-05-29",
+      "usd": 901,
+      "level": 2
+    },
+    {
+      "date": "2026-05-30",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-31",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-01",
+      "usd": 1041,
+      "level": 2
+    },
+    {
+      "date": "2026-06-02",
+      "usd": 2082,
+      "level": 3
+    },
+    {
+      "date": "2026-06-03",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-04",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-05",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-06",
+      "usd": 2082,
+      "level": 3
+    },
+    {
+      "date": "2026-06-07",
+      "usd": 416,
+      "level": 1
+    },
+    {
+      "date": "2026-06-08",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-09",
+      "usd": 416,
+      "level": 1
+    },
+    {
+      "date": "2026-06-10",
+      "usd": 1041,
+      "level": 2
+    },
+    {
+      "date": "2026-06-11",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-12",
+      "usd": 1041,
+      "level": 2
+    },
+    {
+      "date": "2026-06-13",
+      "usd": 416,
+      "level": 1
+    },
+    {
+      "date": "2026-06-14",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-15",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-16",
+      "usd": 4164,
+      "level": 4
+    },
+    {
+      "date": "2026-06-17",
+      "usd": 4164,
+      "level": 4
+    },
+    {
+      "date": "2026-06-18",
+      "usd": 416,
+      "level": 1
+    },
+    {
+      "date": "2026-06-19",
+      "usd": 1041,
+      "level": 2
+    },
+    {
+      "date": "2026-06-20",
+      "usd": 2082,
+      "level": 3
+    },
+    {
+      "date": "2026-06-21",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-22",
+      "usd": 416,
+      "level": 1
+    },
+    {
+      "date": "2026-06-23",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-24",
+      "usd": 416,
+      "level": 1
+    },
+    {
+      "date": "2026-06-25",
+      "usd": 416,
+      "level": 1
+    },
+    {
+      "date": "2026-06-26",
+      "usd": 1041,
+      "level": 2
+    },
+    {
+      "date": "2026-06-27",
+      "usd": 2082,
+      "level": 3
+    },
+    {
+      "date": "2026-06-28",
+      "usd": 416,
+      "level": 1
+    },
+    {
+      "date": "2026-06-29",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-30",
+      "usd": 417,
+      "level": 1
+    },
+    {
+      "date": "2026-07-01",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-02",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-03",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-04",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-05",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-06",
+      "usd": 918,
+      "level": 2
+    },
+    {
+      "date": "2026-07-07",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-08",
+      "usd": 918,
+      "level": 2
+    },
+    {
+      "date": "2026-07-09",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-10",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-11",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-12",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-13",
+      "usd": 918,
+      "level": 2
+    },
+    {
+      "date": "2026-07-14",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-15",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-16",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-17",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-18",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-19",
+      "usd": 918,
+      "level": 2
+    },
+    {
+      "date": "2026-07-20",
+      "usd": 918,
+      "level": 2
+    },
+    {
+      "date": "2026-07-21",
+      "usd": 1836,
+      "level": 3
+    },
+    {
+      "date": "2026-07-22",
+      "usd": 1836,
+      "level": 3
+    },
+    {
+      "date": "2026-07-23",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-24",
+      "usd": 1836,
+      "level": 3
+    },
+    {
+      "date": "2026-07-25",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-26",
+      "usd": 918,
+      "level": 2
+    },
+    {
+      "date": "2026-07-27",
+      "usd": 367,
+      "level": 1
+    },
+    {
+      "date": "2026-07-28",
+      "usd": 918,
+      "level": 2
+    },
+    {
+      "date": "2026-07-29",
+      "usd": 1834,
+      "level": 3
+    },
+    {
+      "date": "2026-07-30",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-31",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-01",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-02",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-03",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-04",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-05",
+      "usd": 474,
+      "level": 1
+    },
+    {
+      "date": "2026-08-06",
+      "usd": 2371,
+      "level": 3
+    },
+    {
+      "date": "2026-08-07",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-08",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-09",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-10",
+      "usd": 474,
+      "level": 1
+    },
+    {
+      "date": "2026-08-11",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-12",
+      "usd": 474,
+      "level": 1
+    },
+    {
+      "date": "2026-08-13",
+      "usd": 4742,
+      "level": 4
+    },
+    {
+      "date": "2026-08-14",
+      "usd": 474,
+      "level": 1
+    },
+    {
+      "date": "2026-08-15",
+      "usd": 474,
+      "level": 1
+    },
+    {
+      "date": "2026-08-16",
+      "usd": 1185,
+      "level": 2
+    },
+    {
+      "date": "2026-08-17",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-18",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-19",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-20",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-21",
+      "usd": 1185,
+      "level": 2
+    },
+    {
+      "date": "2026-08-22",
+      "usd": 4742,
+      "level": 4
+    },
+    {
+      "date": "2026-08-23",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-24",
+      "usd": 2371,
+      "level": 3
+    },
+    {
+      "date": "2026-08-25",
+      "usd": 474,
+      "level": 1
+    },
+    {
+      "date": "2026-08-26",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-27",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-28",
+      "usd": 476,
+      "level": 1
+    },
+    {
+      "date": "2026-08-29",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-30",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-31",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-01",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-02",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-03",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-04",
+      "usd": 6185,
+      "level": 4
+    },
+    {
+      "date": "2026-09-05",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-06",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-07",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-08",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-09",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-10",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-11",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-12",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-13",
+      "usd": 3093,
+      "level": 3
+    },
+    {
+      "date": "2026-09-14",
+      "usd": 1546,
+      "level": 2
+    },
+    {
+      "date": "2026-09-15",
+      "usd": 1546,
+      "level": 2
+    },
+    {
+      "date": "2026-09-16",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-17",
+      "usd": 1546,
+      "level": 2
+    },
+    {
+      "date": "2026-09-18",
+      "usd": 3093,
+      "level": 3
+    },
+    {
+      "date": "2026-09-19",
+      "usd": 1546,
+      "level": 2
+    },
+    {
+      "date": "2026-09-20",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-21",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-22",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-23",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-24",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-25",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-26",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-27",
+      "usd": 1546,
+      "level": 2
+    },
+    {
+      "date": "2026-09-28",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-29",
+      "usd": 619,
+      "level": 1
+    },
+    {
+      "date": "2026-09-30",
+      "usd": 1541,
+      "level": 2
+    },
+    {
+      "date": "2026-10-01",
+      "usd": 1696,
+      "level": 3
+    },
+    {
+      "date": "2026-10-02",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-03",
+      "usd": 3392,
+      "level": 4
+    },
+    {
+      "date": "2026-10-04",
+      "usd": 339,
+      "level": 1
+    },
+    {
+      "date": "2026-10-05",
+      "usd": 339,
+      "level": 1
+    },
+    {
+      "date": "2026-10-06",
+      "usd": 1696,
+      "level": 3
+    },
+    {
+      "date": "2026-10-07",
+      "usd": 3392,
+      "level": 4
+    },
+    {
+      "date": "2026-10-08",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-09",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-10",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-11",
+      "usd": 1696,
+      "level": 3
+    },
+    {
+      "date": "2026-10-12",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-13",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-14",
+      "usd": 1696,
+      "level": 3
+    },
+    {
+      "date": "2026-10-15",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-16",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-17",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-18",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-19",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-20",
+      "usd": 1696,
+      "level": 3
+    },
+    {
+      "date": "2026-10-21",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-22",
+      "usd": 339,
+      "level": 1
+    },
+    {
+      "date": "2026-10-23",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-24",
+      "usd": 339,
+      "level": 1
+    },
+    {
+      "date": "2026-10-25",
+      "usd": 339,
+      "level": 1
+    },
+    {
+      "date": "2026-10-26",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-27",
+      "usd": 339,
+      "level": 1
+    },
+    {
+      "date": "2026-10-28",
+      "usd": 848,
+      "level": 2
+    },
+    {
+      "date": "2026-10-29",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-30",
+      "usd": 339,
+      "level": 1
+    },
+    {
+      "date": "2026-10-31",
+      "usd": 337,
+      "level": 1
+    },
+    {
+      "date": "2026-11-01",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-02",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-03",
+      "usd": 632,
+      "level": 1
+    },
+    {
+      "date": "2026-11-04",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-05",
+      "usd": 3161,
+      "level": 3
+    },
+    {
+      "date": "2026-11-06",
+      "usd": 1581,
+      "level": 2
+    },
+    {
+      "date": "2026-11-07",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-08",
+      "usd": 632,
+      "level": 1
+    },
+    {
+      "date": "2026-11-09",
+      "usd": 1581,
+      "level": 2
+    },
+    {
+      "date": "2026-11-10",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-11",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-12",
+      "usd": 3161,
+      "level": 3
+    },
+    {
+      "date": "2026-11-13",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-14",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-15",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-16",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-17",
+      "usd": 632,
+      "level": 1
+    },
+    {
+      "date": "2026-11-18",
+      "usd": 3161,
+      "level": 3
+    },
+    {
+      "date": "2026-11-19",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-20",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-21",
+      "usd": 3161,
+      "level": 3
+    },
+    {
+      "date": "2026-11-22",
+      "usd": 632,
+      "level": 1
+    },
+    {
+      "date": "2026-11-23",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-24",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-25",
+      "usd": 632,
+      "level": 1
+    },
+    {
+      "date": "2026-11-26",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-27",
+      "usd": 1581,
+      "level": 2
+    },
+    {
+      "date": "2026-11-28",
+      "usd": 632,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
+      "usd": 1582,
+      "level": 2
+    },
+    {
+      "date": "2026-11-30",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-01",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-03",
+      "usd": 2565,
+      "level": 3
+    },
+    {
+      "date": "2026-12-04",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-05",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-07",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-08",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-09",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-10",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-11",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-12",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "usd": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-14",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-15",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-16",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-17",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-18",
+      "usd": 2565,
+      "level": 3
+    },
+    {
+      "date": "2026-12-19",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-21",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-22",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-23",
+      "usd": 2565,
+      "level": 3
+    },
+    {
+      "date": "2026-12-24",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-26",
+      "usd": 513,
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-28",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-29",
+      "usd": 1283,
+      "level": 2
+    },
+    {
+      "date": "2026-12-30",
+      "usd": 2565,
+      "level": 3
+    },
+    {
+      "date": "2026-12-31",
+      "usd": 1280,
+      "level": 2
+    }
+  ],
+  "hours": [
+    37,
+    35,
+    25,
+    18,
+    19,
+    16,
+    9,
+    9,
+    11,
+    16,
+    19,
+    23,
+    22,
+    23,
+    21,
+    20,
+    17,
+    12,
+    11,
+    11,
+    9,
+    8,
+    8,
+    39
+  ],
+  "peakHour": 23,
+  "biggestDay": {
+    "date": "2026-03-14",
+    "usd": 38400,
+    "top": {
+      "chain": "ethereum",
+      "hash": "0x1a1b2c3d4e5f60718293a4b5c6d7e8f901a1b2c3d4e5f60718293a4b5c6d7e8f",
+      "timestamp": 1773489600,
+      "token": "USDC",
+      "amount": 38400,
+      "direction": "out",
+      "counterparty": "0x6f1e3a5c7e9b1d3f5a7c9e1b3d5f7a9c1e3b5d7f",
+      "counterpartyLabel": "Arc Bridge"
+    }
+  },
+  "counterparties": [
+    {
+      "address": "0x3c1d8f0e2a9b47c6d5e8f1a2b3c4d5e6f7a8b9c0",
+      "chain": "ethereum",
+      "label": "Nova Exchange",
+      "usd": 61200
+    },
+    {
+      "address": "0x8e2f4a6b1c3d5e7f9a0b2c4d6e8f0a1b3c5d7e9f",
+      "chain": "ethereum",
+      "label": "Lumen DEX",
+      "usd": 38950
+    },
+    {
+      "address": "0x5b7d9f1a3c5e7a9b1d3f5a7c9e1b3d5f7a9c1e3b",
+      "chain": "ethereum",
+      "label": "Orbit Payments",
+      "usd": 22410
+    },
+    {
+      "address": "0x91c47d2e5f8a0b3c6d9e2f5a8b1c4d7e0f3ae07a",
+      "chain": "ethereum",
+      "usd": 14800
+    },
+    {
+      "address": "0x2a4c6e8f0b2d4f6a8c0e2b4d6f8a0c2e4b6d8f0a",
+      "chain": "ethereum",
+      "label": "Harbor Lending",
+      "usd": 12100
+    }
+  ],
+  "largest": [
+    {
+      "chain": "ethereum",
+      "hash": "0x1a1b2c3d4e5f60718293a4b5c6d7e8f901a1b2c3d4e5f60718293a4b5c6d7e8f",
+      "timestamp": 1773489600,
+      "token": "USDC",
+      "amount": 38400,
+      "direction": "out",
+      "counterparty": "0x6f1e3a5c7e9b1d3f5a7c9e1b3d5f7a9c1e3b5d7f",
+      "counterpartyLabel": "Arc Bridge"
+    },
+    {
+      "chain": "base",
+      "hash": "0x2a1b2c3d4e5f60718293a4b5c6d7e8f902a1b2c3d4e5f60718293a4b5c6d7e8f",
+      "timestamp": 1788350400,
+      "token": "USDC",
+      "amount": 21000,
+      "direction": "out",
+      "counterparty": "0x3c1d8f0e2a9b47c6d5e8f1a2b3c4d5e6f7a8b9c0",
+      "counterpartyLabel": "Nova Exchange"
+    },
+    {
+      "chain": "tron",
+      "hash": "0x3a1b2c3d4e5f60718293a4b5c6d7e8f903a1b2c3d4e5f60718293a4b5c6d7e8f",
+      "timestamp": 1797681600,
+      "token": "USDT",
+      "amount": 17250,
+      "direction": "out",
+      "counterparty": "0x91c47d2e5f8a0b3c6d9e2f5a8b1c4d7e0f3ae07a"
+    },
+    {
+      "chain": "solana",
+      "hash": "0x4a1b2c3d4e5f60718293a4b5c6d7e8f904a1b2c3d4e5f60718293a4b5c6d7e8f",
+      "timestamp": 1780920000,
+      "token": "USDC",
+      "amount": 12800,
+      "direction": "out",
+      "counterparty": "0x8e2f4a6b1c3d5e7f9a0b2c4d6e8f0a1b3c5d7e9f",
+      "counterpartyLabel": "Lumen DEX"
+    },
+    {
+      "chain": "ethereum",
+      "hash": "0x5a1b2c3d4e5f60718293a4b5c6d7e8f905a1b2c3d4e5f60718293a4b5c6d7e8f",
+      "timestamp": 1793102400,
+      "token": "PYUSD",
+      "amount": 9900,
+      "direction": "out",
+      "counterparty": "0x5b7d9f1a3c5e7a9b1d3f5a7c9e1b3d5f7a9c1e3b",
+      "counterpartyLabel": "Orbit Payments"
+    }
+  ],
+  "archetype": {
+    "id": "bridge_hopper",
+    "name": "The Bridge Hopper",
+    "description": "You were active on 5 chains and never let one take more than 46% of your volume. Money goes where the fees are lowest, and you follow it."
+  },
+  "copy": {
+    "intro": {
+      "title": "You moved real money this year.",
+      "sub": "1,284 stablecoin transfers. 5 chains. Zero banks involved. Let's see how it went."
+    },
+    "total": {
+      "title": "$284,512",
+      "sub": "That's about $780 a day, every day of the year."
+    },
+    "coin": {
+      "title": "USDC was your ride or die.",
+      "sub": "68% of everything you moved was USDC. USDT was a distant second.",
+      "tile": "USDC all the way"
+    },
+    "chains": {
+      "title": "You're a Base local.",
+      "sub": "46% of your volume happened on Base, with Solana as your weekend place.",
+      "tile": "Base local"
+    },
+    "fees": {
+      "title": "$41.20 in fees. For the whole year.",
+      "sub": "Across the 214 transactions you sent, that's about 19 cents each."
+    },
+    "biggest": {
+      "title": "March 14.",
+      "pre": "$38,400 in one day, mostly a single 38,400 USDC transfer to ",
+      "post": " on Ethereum. Every square below is a day of your year."
+    },
+    "top": {
+      "title": "Your top five."
+    },
+    "habits": {
+      "title": "Certified night owl.",
+      "short": "Night owl",
+      "sub": "Your busiest hour was 11 pm."
+    },
+    "archetype": {
+      "title": "The Bridge Hopper.",
+      "sub": "You were active on 5 chains and never let one take more than 46% of your volume. Money goes where the fees are lowest, and you follow it."
+    }
+  }
+}

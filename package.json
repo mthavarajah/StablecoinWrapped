@@ -14,6 +14,7 @@
     "probe": "tsx scripts/probe.ts"
   },
   "dependencies": {
+    "@noble/hashes": "^2.5.0",
     "@upstash/ratelimit": "^2.2.4",
     "@upstash/redis": "^1.41.1",
     "bs58": "^6.0.0",

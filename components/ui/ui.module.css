@@ -1,0 +1,166 @@
+.link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  position: relative;
+  z-index: 4;
+}
+.link:hover {
+  text-decoration-color: currentColor;
+}
+
+/* story bar */
+.hbar {
+  margin-top: 10px;
+}
+.hbar .lab {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 15px;
+}
+.hbar .tr {
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  margin-top: 4px;
+}
+.hbar .fl {
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+  transition: width 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* dashboard row bar */
+.lrow {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr) 56px;
+  align-items: center;
+  gap: 10px;
+  margin: 9px 0;
+  font-weight: 700;
+  font-size: 15px;
+}
+.lrow .tr {
+  height: 22px;
+  border-radius: 7px;
+  background: rgba(0, 0, 0, 0.14);
+  overflow: hidden;
+}
+.lrow .tr i {
+  display: block;
+  height: 100%;
+  border-radius: 7px;
+}
+.lrow .p {
+  text-align: right;
+}
+
+/* month bars */
+.months {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 200px;
+}
+.months > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: 6px;
+  font-size: 11.5px;
+  color: #a7a39a;
+}
+.months i {
+  display: block;
+  width: 100%;
+  border-radius: 8px 8px 3px 3px;
+  background: #3a3a44;
+}
+.months .hi i {
+  background: var(--lime);
+}
+.months .hi {
+  color: var(--paper);
+  font-weight: 700;
+}
+
+/* hour bars */
+.hours {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 150px;
+  margin-top: auto;
+}
+.hours i {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  height: 0;
+  transition: height 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.hoursDash {
+  height: 140px;
+  margin-top: 6px;
+}
+.axis {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 6px;
+}
+
+/* year heatmap: one column per week */
+.grid53 {
+  display: grid;
+  grid-template-columns: repeat(53, 1fr);
+  grid-template-rows: repeat(7, auto);
+  grid-auto-flow: column;
+  gap: 2px;
+  margin-top: auto;
+}
+.grid53 i {
+  aspect-ratio: 1;
+  border-radius: 2px;
+}
+
+/* chain bubbles */
+.bub {
+  position: relative;
+  flex: 1;
+  margin-top: 18px;
+}
+.bub div {
+  position: absolute;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font: 800 14px/1.1 var(--archivo);
+  transform: scale(0);
+  transition: transform 0.7s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+.bub.on div {
+  transform: scale(1);
+}
+
+.btn {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font: 800 15px var(--archivo);
+  min-height: 44px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

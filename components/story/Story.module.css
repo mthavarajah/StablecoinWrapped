@@ -1,0 +1,206 @@
+.story {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: grid;
+  place-items: center;
+  z-index: 5;
+}
+.frame {
+  position: relative;
+  width: min(440px, 100vw);
+  height: min(100vh, 860px);
+  height: min(100dvh, 860px);
+  overflow: hidden;
+}
+@media (min-width: 480px) and (min-height: 880px) {
+  .frame {
+    border-radius: 24px;
+  }
+}
+.bars {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  gap: 4px;
+  z-index: 3;
+}
+.bars i {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+.bars i b {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: currentColor;
+}
+.top {
+  position: absolute;
+  top: 24px;
+  left: 16px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 3;
+  font-size: 13px;
+  font-weight: 600;
+}
+.who {
+  flex: 1;
+  opacity: 0.85;
+}
+.top button {
+  background: rgba(0, 0, 0, 0.18);
+  border: 0;
+  color: inherit;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 18px;
+}
+.slide {
+  position: absolute;
+  inset: 0;
+  padding: 84px 26px 64px;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s;
+}
+.slide.on {
+  opacity: 1;
+  pointer-events: auto;
+}
+.slide.end {
+  justify-content: center;
+}
+.k {
+  font-weight: 700;
+  font-size: 15px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+.slide h2 {
+  font-size: clamp(40px, 11vw, 60px);
+  line-height: 0.92;
+}
+.slide h2.xl {
+  font-size: clamp(46px, 13vw, 72px);
+}
+.sub {
+  font-size: 17px;
+  margin-top: 14px;
+  margin-bottom: 0;
+  max-width: 22em;
+  opacity: 0.9;
+}
+.tap {
+  position: absolute;
+  top: 70px;
+  bottom: 0;
+  width: 35%;
+  z-index: 2;
+  background: none;
+  border: 0;
+}
+.tapL {
+  left: 0;
+}
+.tapR {
+  right: 0;
+  width: 65%;
+}
+.rise {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.5s,
+    transform 0.5s;
+}
+.on .rise {
+  opacity: 1;
+  transform: none;
+}
+.on .d1 {
+  transition-delay: 0.15s;
+}
+.on .d2 {
+  transition-delay: 0.35s;
+}
+.on .d3 {
+  transition-delay: 0.55s;
+}
+.on .d4 {
+  transition-delay: 0.75s;
+}
+.cp {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.14);
+  font-weight: 700;
+  font-size: 18px;
+}
+.cp .n {
+  font: 900 34px/1 var(--archivo);
+  width: 40px;
+}
+.cp .v {
+  margin-left: auto;
+  font-weight: 600;
+  font-size: 15px;
+}
+.share {
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 22px;
+  padding: 20px;
+  margin-top: 6px;
+}
+.shareTitle {
+  font: 900 30px/1 var(--archivo);
+}
+.shareWho {
+  font-size: 12.5px;
+  color: #55524c;
+  margin-top: 4px;
+}
+.share .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 12px;
+}
+.share .row div {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #55524c;
+}
+.share .row b {
+  display: block;
+  font: 900 24px/1.05 var(--archivo);
+  color: var(--ink);
+}
+.acts {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  position: relative;
+  z-index: 4;
+}
+.acts button {
+  flex: 1;
+  min-height: 48px;
+  border-radius: 14px;
+  border: 0;
+  font: 800 16px var(--archivo);
+}

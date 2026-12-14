@@ -25,7 +25,7 @@ Deviations from AGENTS.md made during the build, with the reason for each.
 9. **DefiLlama `batchHistorical` is GET.** AGENTS.md says POST; the endpoint returns 404 for POST.
 10. **Solana fees are counted whenever the wallet is the fee payer** of a transaction that moved a tracked
     stablecoin (§4.3), so a swap into USDC that the wallet signed counts as a fee-paying transaction.
-11. **Deployed without Upstash Redis.** `vercel integration add upstash/upstash-kv` stops at a marketplace
+11. **Upstash Redis was added after the first deploy.** (Originally deployed without it.) `vercel integration add upstash/upstash-kv` stops at a marketplace
     terms page that must be accepted in a browser. Production runs on the in-memory cache fallback (§8):
     repeat wraps hit the cache only on the same warm instance, rate limiting is off, and share images show
     the generic card unless the wrap is cached on the instance rendering them. Accept the terms at
@@ -37,3 +37,6 @@ Deviations from AGENTS.md made during the build, with the reason for each.
 13. **Helius pages are 1,000 transactions** (the method's maximum) and version-1 transactions are accepted.
     Very high-frequency Solana bot wallets can still exceed the 50 s per-chain budget; that chain is then
     reported as failed instead of timing out the whole request.
+14. **Partial wraps are cached for 10 minutes.** When some chains fail, the result is still cached briefly so
+    share links and the OG image work, and the failed chains are retried after the short TTL. Complete wraps
+    keep the 24 h TTL from §5.1.

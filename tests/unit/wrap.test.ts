@@ -59,8 +59,8 @@ describe('runWrap', () => {
       expect(last.data.totals.transfers).toBe(4);
       expect(last.data.fees.total).toBe(1);
     }
-    // partial (polygon failed) → not cached
-    expect(await cachedWrap(W, 2026, 'UTC')).toBeNull();
+    // partial (polygon failed) → still cached, briefly, so share links work
+    expect(await cachedWrap(W, 2026, 'UTC')).not.toBeNull();
   });
 
   it('caches complete wraps and serves the next request from cache', async () => {

@@ -57,7 +57,7 @@ export function buildCopy(x: CopyInput): StoryCopy {
       ? { title: 'Zero fees.', sub: 'You only received. Someone else paid the gas.' }
       : {
           title: `${fee(x.fees.total)} in fees. For the whole year.`,
-          sub: `Across the ${count(x.sentTx)} ${x.sentTx === 1 ? 'transaction' : 'transactions'} you sent, that's about ${feeEach(x.fees.perTx)} each.`,
+          sub: `Across the ${count(x.sentTx)} ${x.sentTx === 1 ? 'transaction' : 'transactions'} you sent, that's ${x.fees.perTx < 0.005 ? '' : 'about '}${feeEach(x.fees.perTx)} each.`,
         };
 
   const t = x.biggestDay.top;

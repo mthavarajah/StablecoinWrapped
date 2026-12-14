@@ -10,6 +10,7 @@ import { yearRange } from './time';
 import type { ChainId, ProgressEvent, ProviderResult, WrapResult } from './types';
 
 const DAY = 24 * 60 * 60;
+const PARTIAL_TTL = 10 * 60;
 /** Per-chain budget so one slow provider can't sink the whole request. */
 export const CHAIN_BUDGET_MS = Number(process.env.WRAP_CHAIN_BUDGET_MS ?? 50_000);
 
@@ -108,9 +109,8 @@ export async function runWrap(
     emit({ type: 'error', code: 'no_activity' });
     return;
   }
-  // only cache complete wraps; a partial one (some chain failed) should be retried next time
-  if (ok.length === t.chains.length) {
-    await Promise.all([c.set(wrapKey(t.address, year, tz), result, DAY), c.set(wrapKey(t.address, year, 'latest'), result, DAY)]);
-  }
+  // complete wraps keep for a day; partial ones (a chain failed) only briefly, so that chain is retried soon
+  const ttl = ok.length === t.chains.length ? DAY : PARTIAL_TTL;
+  await Promise.all([c.set(wrapKey(t.address, year, tz), result, ttl), c.set(wrapKey(t.address, year, 'latest'), result, ttl)]);
   emit({ type: 'result', data: result });
 }

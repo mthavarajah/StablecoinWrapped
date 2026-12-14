@@ -104,3 +104,12 @@ describe('copy', () => {
     expect(c({}).archetype).toEqual({ title: 'The Bridge Hopper.', sub: 'desc' });
   });
 });
+
+describe('sub-cent fees copy', () => {
+  it('drops "about" for less than a cent', () => {
+    expect(c({ sentTx: 5, fees: { total: 0.001, perTx: 0.0002 } }).fees).toEqual({
+      title: '<$0.01 in fees. For the whole year.',
+      sub: "Across the 5 transactions you sent, that's less than a cent each.",
+    });
+  });
+});
